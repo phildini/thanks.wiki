@@ -4,6 +4,8 @@
 
 ### Installed directories & files ###
 
+> There are two basic formats currently implemented for Python eggs:
+
 [width="90%"]
 |=======
 | .egg | a directory or zipfile containing the project’s code and resources, along with an EGG-INFO subdirectory that contains the project’s metadata
