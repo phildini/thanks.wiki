@@ -1,0 +1,15 @@
+# Formats #
+
+## Eggs ## 
+
+### Installed directories & files ###
+
+[width="90%"]
+|=======
+| .egg | a directory or zipfile containing the project’s code and resources, along with an EGG-INFO subdirectory that contains the project’s metadata
+| .egg-info | a file or directory placed adjacent to the project’s code and resources, that directly contains the project’s metadata.
+|=======
+
+## References ##
+
+https://setuptools.readthedocs.io/en/latest/formats.html
