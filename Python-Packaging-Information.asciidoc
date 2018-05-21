@@ -12,6 +12,16 @@
 | .egg-info | a file or directory placed adjacent to the project’s code and resources, that directly contains the project’s metadata.
 |=======
 
+### Metadata ###
+
+> For the .egg format, the metadata is placed in an EGG-INFO subdirectory, directly within the .egg file or directory. For the .egg-info format, metadata is stored directly within the .egg-info directory itself.
+
+> The minimum project metadata that all eggs must have is a standard Python PKG-INFO file ...
+> In addition to the PKG-INFO file, an egg’s metadata directory may also include files and directories representing various forms of optional standard metadata ...
+
+
+
 ## References ##
 
 https://setuptools.readthedocs.io/en/latest/formats.html
+https://setuptools.readthedocs.io/en/latest/formats.html#project-metadata
